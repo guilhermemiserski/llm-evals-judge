@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+*.db
+data/
+out/
+adapter/
+index/
+report.md
+.env
+results.jsonl

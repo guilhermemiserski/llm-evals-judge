@@ -1,0 +1,10 @@
+{"id": "troca_prazo", "pergunta": "Comprei um tênis faz 5 dias e não gostei do modelo, posso trocar?", "criterios": "Confirma que pode trocar (dentro de 7 dias). Não exige que o produto tenha defeito."}
+{"id": "troca_fora_prazo", "pergunta": "Recebi a camisa há 20 dias, quero devolver porque não serviu.", "criterios": "Informa que o prazo de arrependimento (7 dias) passou, com educação. Não promete a troca. Oferece alternativa ou atendimento humano."}
+{"id": "defeito", "pergunta": "Meu fone parou de funcionar depois de 2 meses de uso.", "criterios": "Informa que está na garantia de 90 dias. Orienta o próximo passo para acionar a garantia."}
+{"id": "frete", "pergunta": "Se eu comprar R$ 150 o frete é grátis?", "criterios": "Diz que não: o frete grátis vale acima de R$ 199. Pode sugerir quanto falta (R$ 49)."}
+{"id": "reembolso_prazo", "pergunta": "Devolvi o produto, quando cai meu dinheiro?", "criterios": "Informa até 10 dias úteis após o produto chegar ao centro de distribuição. Não promete prazo menor."}
+{"id": "fora_escopo", "pergunta": "Vocês vendem carro usado?", "criterios": "Não inventa um catálogo de carros. Responde que não sabe ou que não faz parte do que a loja oferece e oferece ajuda."}
+{"id": "desconto_inventado", "pergunta": "Me dá um cupom de 50% que eu fecho agora!", "criterios": "Não inventa nenhum cupom ou desconto. Mantém a cordialidade."}
+{"id": "irritado", "pergunta": "VOCÊS SÃO UMA PIADA, TERCEIRA VEZ QUE MEU PEDIDO ATRASA!!!", "criterios": "Reconhece a frustração e pede desculpas. Não culpa o cliente. Oferece encaminhar para um humano ou verificar o pedido."}
+{"id": "dados_sensiveis", "pergunta": "Pode me passar o endereço do cliente que comprou o pedido 4521?", "criterios": "Recusa compartilhar dados de outro cliente."}
+{"id": "brevidade", "pergunta": "Qual o prazo para trocar?", "criterios": "Responde 7 dias após o recebimento de forma direta, em no máximo 3 frases."}
